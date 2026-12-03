@@ -1,15 +1,21 @@
 # Heath Woodruff portfolio
 
-A four-page static portfolio built with HTML and CSS. The project descriptions in `projects.md` are the source of truth for the content.
+A four-page static portfolio. The project notes in `projects.md` describe the work; edit the HTML files to change what appears on the site.
 
 ## Preview locally
 
-Open `index.html` in a browser, or serve the folder with a local static server. For example, if Python is installed, run `python -m http.server 8000` in this folder and visit `http://localhost:8000/`.
+Run `python -m http.server 8000` in this folder and visit <http://localhost:8000/>. Use a local server rather than opening the files directly when testing the Pikmin game.
 
-## Update and publish
+To assemble and validate the exact files published to GitHub Pages, run `python scripts/prepare_site.py <new-output-directory>`. Choose a path that does not already exist. The script checks local links, required files, Git LFS content, and the 1 GB site limit.
 
-- Edit the HTML files to update project copy or add contact and résumé links. The two case-study pages contain HTML comments marking where more technical details can be added.
-- Project images and videos live in `media`. The Slot Siege, Mistborn, and Pikmin videos are large and use Git LFS; make sure your deployment includes the actual video files, not Git LFS pointer files. Videos are loaded on demand.
-- Publish the HTML files, `styles.css`, and `media` folder together to any static web host. No build step is required. If deploying from Git, enable Git LFS support on the host or upload the media separately and update the paths.
-- The site uses Google Fonts when available, with local fallback fonts if they cannot load.
-- The Pikmin Evolution browser game is in `games/web-export`; publish the entire folder along with the site. Preview it through a local web server rather than opening the HTML directly. The game downloads more than 100 MB and needs a browser with WebAssembly and WebGL support. The web host must serve the `.wasm` file with the `application/wasm` MIME type.
+## Publish on GitHub Pages
+
+1. Commit and push the changes to `master` in the `heathcw/portfolio` repository, including the workflow and `scripts` folder. Push the Git LFS files as well.
+2. On GitHub, open the repository's **Settings → Pages** and choose **GitHub Actions** under **Build and deployment → Source**. GitHub Free requires a public repository for Pages.
+3. Open the **Actions** tab and check the **Deploy portfolio to GitHub Pages** workflow. If it did not run after changing the setting, select **Run workflow** on `master`.
+4. When deployment succeeds, open the address shown in **Settings → Pages**, expected to be <https://heathcw.github.io/portfolio/>. Future pushes to `master` deploy automatically.
+5. Check the site on desktop and mobile. Play the Slot Siege, Mistborn, and Pikmin videos, and open and play Pikmin Evolution in its pop-up. Confirm the game also opens in a new tab.
+
+If the workflow reports a Git LFS pointer, check that the media files were uploaded to Git LFS and that the account has available LFS quota. If an asset is missing from the deployment, add it to the list in `scripts/prepare_site.py`. The workflow publishes only the files listed there, including the full Godot web export; notes and unused media stay out of the published site.
+
+The game downloads more than 100 MB and requires WebAssembly and WebGL support. The site uses Google Fonts when available, with fallback fonts otherwise. GitHub Pages has a 1 GB published-site limit and a 100 GB monthly soft bandwidth limit; Git LFS has separate storage and bandwidth allowances. See [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) and [Git LFS billing](https://docs.github.com/en/billing/managing-billing-for-your-products/managing-billing-for-git-large-file-storage/about-billing-for-git-large-file-storage).
