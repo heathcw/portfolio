@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Heath Woodruff's player controller and combat work on a Mistborn-inspired fighting game.">
+    <meta name="description" content="Heath Woodruff's player controller and combat work on a Mistborn-inspired action platformer.">
     <title>Mistborn Game | Heath Woodruff</title>
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -31,12 +31,9 @@
                 Mistborn<br><em>Game.</em>
               </h1>
               <p>
-                A fighting game inspired by the world of Mistborn.
+                An action platformer slice inspired by the world of Mistborn.
               </p>
               <span class="status-pill">In development</span>
-            </div>
-            <div class="mist-hero-symbol" aria-hidden="true">
-              ✳
             </div>
           </div>
         </div>
@@ -52,7 +49,7 @@
         </div>
         <div class="project-description">
           <p class="lead">
-            Inspired by Street Fighter and Avatar Legends, this fighting game imagines characters from Brandon Sanderson's Mistborn in a story mode and player-versus-player combat.
+            Play as Vin the Mistborn in this small slice of an action platformer based on Brandon Sanderson's Mistborn series.
           </p>
           <div class="facts">
             <div>
@@ -100,21 +97,35 @@
               I'm building the player controller and a slash mechanic with hitboxes.
             </p>
             <p>
-              This work in progress explores the foundations of controlling a fighter and connecting attacks with their targets.
+              This work in progress explores the foundations of player movement and connecting attacks with their targets.
             </p>
             <!-- Add specific controller and hitbox implementation details, design decisions, and lessons learned here when available. -->
           </div>
         </div>
         <div class="wrap">
           <figure class="wide-figure video-figure">
-            <video controls preload="none" playsinline aria-label="Mistborn game player feedback video">
-              <source src="media/mistborn/WoodruffHeath_PlayerFeedback.mp4" type="video/mp4">
+            <video controls preload="none" playsinline poster="media/mistborn/gameScreenshot.png" aria-label="Mistborn game gameplay video">
+              <source src="media/mistborn/Mistborn%20video%202.mp4" type="video/mp4">
               Your browser does not support video playback.
             </video>
             <figcaption>
-              <span>See it in motion</span><span>Mistborn Game / Player feedback</span>
+              <span>See it in motion</span><span>Mistborn Game / Gameplay</span>
             </figcaption>
           </figure>
+          <div class="combat-gallery">
+            <figure>
+              <a href="media/mistborn/slashComponent.png" aria-label="View the slash component Blueprint screenshot at full size">
+                <img src="media/mistborn/slashComponent.png" alt="Unreal Engine Blueprint graph for the slash component, including a box trace and damage application" loading="lazy">
+              </a>
+              <figcaption>Slash component / Blueprint</figcaption>
+            </figure>
+            <figure>
+              <a href="media/mistborn/enemyAIAttackCPP.png" aria-label="View the enemy AI attack C++ screenshot at full size">
+                <img src="media/mistborn/enemyAIAttackCPP.png" alt="C++ code for an enemy AI attack behavior tree task" loading="lazy">
+              </a>
+              <figcaption>Enemy AI attack / C++</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
       <section class="next-project">

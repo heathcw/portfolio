@@ -33,7 +33,7 @@ Source of truth for portfolio project pages. Media and download links get filled
 - **Role:** Gameplay programmer — player controller and slash mechanic with hitboxes (WIP)
 - **Engine & tools:** Unreal Engine (Blueprints and C++)
 - **Size:** 4 months · class of ~20–30 (individual projects; shared models/mechanics allowed)
-- **Pitch:** A fighting game inspired by Street Fighter and Avatar Legends where you play as characters from Brandon Sanderson’s Mistborn — including a story mode as Vin with allomantic powers, and a PvP mode where you fight other players as any character.
+- **Pitch:** Play as Vin the Mistborn in this small slice of an action platformer game based off of Brandon Sanderson's Mistborn Series
 - **Links:** To be added
 - **Media:** see Media Folder
 - **Status:** In development

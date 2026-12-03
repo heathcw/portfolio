@@ -1,7 +1,5 @@
 what's next?
 
-- Mistborn game screenshot
-- Mistborn game improved video
 - Pikmin Evolution screenshot
 - Pikmin Evolution embedded game
 - Flappy Bird video if possible
