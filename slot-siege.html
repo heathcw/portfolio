@@ -89,19 +89,32 @@
           </div>
           <div class="case-copy">
             <p class="lead">
-              I worked on combat mechanics, difficulty systems, and cosmetics as one of the project's lead engineers.
+              I implemented the fire, ice, and life staffs, giving each weapon its own projectile, effects, and upgrade progression.
             </p>
             <p>
-              Slot Siege brings combat and survival together with the unpredictability of the slot machine. My work helped shape the systems players interact with as they fight to keep their defenses standing.
+              Each projectile is a separate Godot scene with its own velocity, cast cooldown, damage radius, and damage value. I also defined how those values change as the weapons are upgraded.
             </p>
-            <!-- Add specific combat implementation details, design decisions, and lessons learned here when available. -->
+            <h3>Three staffs, three ways to fight</h3>
+            <p>
+              The fire staff burns enemies in a radius, dealing extra damage in ticks once per second. The ice staff slows nearby enemies by multiplying their movement speed. The life staff creates a circle that heals players inside it while sapping health from enemies.
+            </p>
+            <h3>Finding the right balance</h3>
+            <p>
+              The life staff was initially strong enough to destroy even the largest enemies quickly. I limited it to one circle and capped its life drain, but that made it too weak. I revisited the balance, allowing two circles at once and letting them heal structures and defenses too.
+            </p>
+            <p>
+              I used AI assistance for much of the visual effects and multiplayer synchronization, iterating on the results as I developed the staffs. I also worked on difficulty systems and cosmetics as one of the project's lead engineers.
+            </p>
           </div>
         </div>
         <div class="wrap">
-          <figure class="wide-figure">
-            <img src="media/slot%20siege/4301510_18.jpg" alt="First-person Slot Siege gameplay with enemies approaching a slot machine and defenses" loading="lazy">
+          <figure class="wide-figure video-figure">
+            <video controls preload="none" playsinline poster="media/slot%20siege/4301510_18.jpg" aria-label="Slot Siege magic staffs gameplay video">
+              <source src="media/slot%20siege/MagicStaffs.mp4" type="video/mp4">
+              Your browser does not support video playback.
+            </video>
             <figcaption>
-              <span>In the game</span><span>Slot Siege / Gameplay</span>
+              <span>See the staffs in action</span><span>Slot Siege / Gameplay</span>
             </figcaption>
           </figure>
         </div>

@@ -135,3 +135,37 @@
     padding: 14px;
   }
 }
+
+/* About, contact, and case study details */
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10%;
+  padding-block: 110px;
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-copy {
+  align-self: end;
+  color: #566257;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 28px;
+  margin-top: 25px;
+}
+
+.case-copy h3 {
+  margin: 36px 0 12px;
+  font-size: 28px;
+}
+
+@media (max-width: 800px) {
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-block: 80px;
+  }
+}

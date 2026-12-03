@@ -2,3 +2,4 @@ media/mistborn/WoodruffHeath_PlayerFeedback.mp4 filter=lfs diff=lfs merge=lfs -t
 media/pikmin[[:space:]]evolution/HeathWoodruff_PikminEvolution.mp4 filter=lfs diff=lfs merge=lfs -text
 media/renders/heath_woodruff_hero_object.mp4 filter=lfs diff=lfs merge=lfs -text
 media/mistborn/Mistborn[[:space:]]video[[:space:]]2.mp4 filter=lfs diff=lfs merge=lfs -text
+media/slot[[:space:]]siege/MagicStaffs.mp4 filter=lfs diff=lfs merge=lfs -text

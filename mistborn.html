@@ -97,9 +97,20 @@
               I'm building the player controller and a slash mechanic with hitboxes.
             </p>
             <p>
-              This work in progress explores the foundations of player movement and connecting attacks with their targets.
+              The slash uses a box trace to detect enemies and destructible objects such as barrels and chests, then applies damage to targets it hits. Sound and visual effects help make each strike feel satisfying.
             </p>
-            <!-- Add specific controller and hitbox implementation details, design decisions, and lessons learned here when available. -->
+            <h3>Timing the strike</h3>
+            <p>
+              I tuned the startup, active, and recovery timing around the attack animation. I initially used Super Smash Bros. frame data as a reference, but it felt surprisingly fast for this animation, so I slowed the slash down. The feel is still a work in progress that I plan to keep refining.
+            </p>
+            <h3>Making the combo count</h3>
+            <p>
+              The slash originally hit only one object at a time, which felt wrong for such a wide attack. I added a multi-box trace and looped through the hit actors, keeping track of those already checked to avoid applying damage more than once. When testing showed that multiple hits made the first attack too powerful, I reserved that effect for the second combo hit, making the sweep more rewarding.
+            </p>
+            <h3>Enemy behavior</h3>
+            <p>
+              Working alongside AI, I built the enemy base, controller, and attack function in C++, then used a behavior tree to make the enemy wait until it sees the player in its movement volume, move toward them, and trigger its attack.
+            </p>
           </div>
         </div>
         <div class="wrap">
