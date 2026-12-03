@@ -54,17 +54,6 @@ at first the slash could only hit one object at a time. this felt odd for how bi
 
 ---
 
-## Flappy Bird Copy
-
-- **Role:** Sole developer
-- **Engine & tools:** Unity
-- **Size:** 1 month · solo
-- **Pitch:** Flappy Bird!
-- **Links:** To be added
-- **Media:** To be added
-- **Status:** Playable
-
-
 ## About me
 
 This is about me, choose what you want to include. I'm a student at Brigham Young University in the Computer Science: Animation & Game Design emphasis. I love consuming and creating games in equal ammounts. my consumming helps me be a better creater and my creating helps me notice more of the details of what I consume. My favorite games include Legend of Zelda: Windwaker, Bloodborne, and Pikmin 2. I'm from Maryland, I'm a middle child of 5. When I'm not consuming or creating, I also like cooking, walks, and lifting weights. I love creating games because it feels like I'm sharing a part of myself with other people. I put a portion of my soul into the games that I make and it is a way that I hope to share joy and meaning with others.

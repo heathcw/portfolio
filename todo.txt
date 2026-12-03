@@ -1,6 +1,1 @@
 what's next?
-
-- Pikmin Evolution screenshot
-- Pikmin Evolution embedded game
-- Flappy Bird video if possible
-- Examine Text and improve
